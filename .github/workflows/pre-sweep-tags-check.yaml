@@ -1,8 +1,6 @@
 name: Pre-Sweep Tag Guard (05:30 SGT)
 
 on:
-  schedule:
-    - cron: '30 21 * * *' # 05:30 AM Asia/Singapore (30 mins before 06:00 AM teardown)
   workflow_dispatch:
 
 permissions:
